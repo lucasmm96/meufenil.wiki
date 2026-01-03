@@ -1,5 +1,3 @@
-# Workflow de Banco de Dados — Supabase (DEV → PROD)
-
 ## Objetivo
 Estabelecer um fluxo seguro e reproduzível para desenvolver, validar e promover alterações de banco de dados entre os ambientes DEV e PROD utilizando Supabase.
 
