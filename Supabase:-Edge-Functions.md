@@ -1,5 +1,3 @@
-# Supabase Edge Functions — Guia Técnico do Projeto *meufenil*
-
 Este documento descreve **como funcionam, como foram implementadas e como manter/criar novas Edge Functions** no projeto **meufenil**.
 
 Ele foi escrito com foco em:
